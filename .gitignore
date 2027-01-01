@@ -1,0 +1,7 @@
+.gradle/
+build/
+app/build/
+local.properties
+manual/build/
+*.apk
+*.idsig
